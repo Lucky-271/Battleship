@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" width="640" height="420">
+ <rect width="640" height="420" rx="24" fill="#dce9ff"/>
+ <circle cx="543" cy="78" r="95" fill="#bfd5ff"/><circle cx="70" cy="370" r="100" fill="#cbdfff"/>
+ <rect x="55" y="66" width="465" height="295" rx="20" fill="#14243d"/>
+ <path d="M55 108H520" stroke="#465971" stroke-width="2"/>
+ <g fill="#b6c9e8"><circle cx="80" cy="87" r="5"/><circle cx="98" cy="87" r="5"/><circle cx="116" cy="87" r="5"/></g>
+ <g font-family="monospace" font-size="24" font-weight="bold"><text x="88" y="158" fill="#86b7ff">&lt;html&gt;</text><text x="108" y="199" fill="#b7e4ca">&lt;main&gt;</text><text x="128" y="240" fill="#fff">Hello, IT Club!</text><text x="108" y="281" fill="#b7e4ca">&lt;/main&gt;</text><text x="88" y="322" fill="#86b7ff">&lt;/html&gt;</text></g>
+ <rect x="420" y="218" width="170" height="150" rx="15" fill="#fff" stroke="#1455c0" stroke-width="3"/>
+ <rect x="440" y="240" width="130" height="15" rx="5" fill="#1455c0"/><rect x="440" y="268" width="60" height="75" rx="5" fill="#cbdfff"/><rect x="510" y="268" width="60" height="32" rx="5" fill="#9bc0ff"/><rect x="510" y="310" width="60" height="33" rx="5" fill="#dce9ff"/>
+</svg>
