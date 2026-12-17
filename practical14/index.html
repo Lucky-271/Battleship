@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>IT Club — студенческое сообщество</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Перейти к содержанию</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#main"><span aria-hidden="true">&lt;/&gt;</span> IT CLUB</a>
+      <nav aria-label="Основная навигация">
+        <a href="#about">О клубе</a><a href="#events">Мероприятия</a><a href="#contact">Контакты</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" tabindex="-1" class="wrap">
+    <section id="about" class="hero" aria-labelledby="about-title">
+      <div>
+        <p class="eyebrow">СТУДЕНЧЕСКОЕ СООБЩЕСТВО · IT</p>
+        <h1 id="about-title">Учись. Создавай.<br>Развивайся вместе.</h1>
+        <p class="intro">IT Club объединяет студентов, интересующихся программированием, дизайном и цифровыми технологиями. Мы учимся на практике, создаём проекты и обмениваемся опытом.</p>
+        <a class="button" href="#contact">Вступить в клуб</a>
+      </div>
+      <img src="images/code.svg" alt="Иллюстрация окна редактора кода и элементов веб-интерфейса" width="640" height="420">
+    </section>
+    <section id="events" aria-labelledby="events-title">
+      <p class="eyebrow">01 / ПРАКТИКА</p>
+      <h2 id="events-title">Наши мероприятия</h2>
+      <div class="cards">
+        <article class="event"><span class="number">01 / WEB</span><h3>Веб-разработка</h3><p>Создаём адаптивные сайты с помощью HTML и CSS.</p></article>
+        <article class="event"><span class="number">02 / TEAM</span><h3>Хакатон</h3><p>Работаем в командах над цифровыми решениями и представляем прототипы.</p></article>
+        <article class="event"><span class="number">03 / AI</span><h3>Введение в ИИ</h3><p>Знакомимся с машинным обучением и обсуждаем ответственное применение ИИ.</p></article>
+      </div>
+    </section>
+    <section id="benefits" class="benefits" aria-labelledby="benefits-title">
+      <img src="images/team.svg" alt="Три участника команды обсуждают цифровой проект за общим столом" width="640" height="420" loading="lazy">
+      <div><p class="eyebrow">02 / СООБЩЕСТВО</p><h2 id="benefits-title">Что ты получишь?</h2>
+        <ul><li>Практические навыки программирования</li><li>Опыт командной работы</li><li>Проекты для личного портфолио</li></ul>
+        <p>Начать обучение можно с <a href="https://developer.mozilla.org/ru/docs/Web">документации MDN Web Docs</a>.</p>
+      </div>
+    </section>
+    <section id="contact" class="contact" aria-labelledby="contact-title">
+      <div><p class="eyebrow">03 / ПРИСОЕДИНЯЙСЯ</p><h2 id="contact-title">Стань частью клуба</h2><p>Заполни учебную форму, чтобы проверить её работу. Данные не отправляются на сервер.</p><p id="form-note" class="muted">Все поля обязательны. Форма демонстрационная.</p></div>
+      <form id="join-form" aria-describedby="form-note">
+        <label for="email">Электронная почта</label><input id="email" type="email" required placeholder="student@example.com">
+        <label for="message">Расскажи о своих интересах</label><textarea id="message" rows="4" required placeholder="Например, веб-разработка или ИИ"></textarea>
+        <button class="button" type="submit">Проверить заявку</button><p id="status" role="status" class="muted"></p>
+      </form>
+    </section>
+  </main>
+  <footer><div class="wrap footer-inner"><span>© 2026 IT Club · Учебный проект</span><a href="#about">Наверх ↑</a></div></footer>
+  <script src="form.js"></script>
+</body>
+</html>
